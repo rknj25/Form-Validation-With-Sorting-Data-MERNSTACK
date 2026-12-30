@@ -49,7 +49,7 @@ const Form = () => {
             }
         try{
 
-                const res=await axios.post('http://localhost:9999/api/add',form)
+                const res=await axios.post('https://form-validation-with-sorting-data.onrender.com/api/add',form)
             alert(res.data.message);
              setForm({
             name: "",
@@ -69,7 +69,7 @@ const Form = () => {
     }
     const getUser=async()=>{
             try{
-                const res=await axios.get('http://localhost:9999/api/view')
+                const res=await axios.get('https://form-validation-with-sorting-data.onrender.com/api/view')
                 setUser(res.data);
             }
             catch(error){
